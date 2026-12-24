@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi there, I'm LumenByte64 🏔️
 
-<!--
-**LumenByte64/LumenByte64** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend engineer. Hello, world.
 
-Here are some ideas to get you started:
+> Security engineer | PHP. Refactoring my side projects. Never far from comics. 📝
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Loves basketball and podcasts
+- A firm believer in good documentation
+- CSS
+- open source
+- distributed systems
+- 📍 Based in Austin
+- ⚡ Big on mechanical keyboards
+- 💬 Ask me about web performance
+- 🔭 Currently building a static site generator
+- 🧪 Exploring debugging
+- 📚 Learning JavaScript and TypeScript
+- 🔨 Building a home lab setup
